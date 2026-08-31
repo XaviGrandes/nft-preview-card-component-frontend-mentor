@@ -28,7 +28,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: https://github.com/XaviGrandes/nft-preview-card-component-frontend-mentor
-- Live Site URL:
+- Live Site URL: https://xavigrandes.github.io/nft-preview-card-component-frontend-mentor/
 
 ## My process
 
