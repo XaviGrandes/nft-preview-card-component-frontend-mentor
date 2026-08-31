@@ -1,0 +1,167 @@
+:root {
+  /* Primary */
+  --blue-500: hsl(215, 51%, 70%);
+  --cyan-400: hsl(178, 100%, 50%);
+
+  /* Neutral */
+  --blue-950: hsl(217, 54%, 11%);
+  --blue-900: hsl(216, 50%, 16%);
+  --blue-800: hsl(215, 32%, 27%);
+  --white: hsl(0, 0%, 100%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem; /* 16px base / 18px en párrafos */
+  background-color: var(--blue-950);
+  color: var(--blue-500);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background-color: var(--blue-900);
+  max-width: 21.875rem; /* 350px */
+  width: 100%;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 1.5rem 2rem 1rem rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Imagen principal */
+.card-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-image .nft-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsla(178, 100%, 50%, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0; /* hidden by default */
+  transition: opacity 0.3s ease;
+}
+
+.image-overlay img {
+  height: 3rem; 
+  width: auto;
+}
+
+.card-image:hover .image-overlay {
+  opacity: 1;
+}
+
+.card-title a {
+  color: var(--white);
+  font-size: 1.375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.card-title a:hover {
+  color: var(--cyan-400);
+}
+
+/* Texto descriptivo */
+.card-description {
+  color: var(--blue-500);
+  font-weight: 300;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+/* Información de ETH y Tiempo */
+.nft-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nft-info .price {
+  color: var(--cyan-400);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nft-info .time-left {
+  color: var(--blue-500);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 400;
+}
+
+/* Separador */
+.separator {
+  border: none;
+  border-top: 1px solid var(--blue-800);
+}
+
+/* Pie del autor */
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.95rem;
+  color: var(--blue-500);
+}
+
+.author-info img {
+  height: 2rem;
+  width: 2rem;
+  border: 1px solid var(--white);
+  border-radius: 50%;
+}
+
+.author-info a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+.author-info a:hover {
+  color: var(--cyan-400);
+}
